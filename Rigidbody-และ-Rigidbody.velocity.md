@@ -10,7 +10,9 @@ Rigibody นั้นมีสคริป API ที่ทำให้สาม
 ในสคริป FixedUPdate คือเป็นทีี่ๆแนะนำในการเพิ่มแรงหรือเปลี่ยนการตั้งค่า rigidbody (ในทางตรงกันข้าม Update ใช้สำหรับอัพเดตเฟรมอื่น ๆ ส่วนใหญ่)
 The reason for this is that physics updates are carried out in measured time steps that don't coincide with the frame update. FixedUpdate is called immediately before each physics update and so any changes made there will be processed directly.
 
-A common problem when starting out with Rigidbodies is that the game physics appears to run in "slow motion". This is actually due to the scale used for your models. The default gravity settings assume that one world unit corresponds to one metre of distance. With non-physical games, it doesn't make much difference if your models are all 100 units long but when using physics, they will be treated as very large objects. If a large scale is used for objects that are supposed to be small, they will appear to fall very slowly - the physics engine thinks they are very large objects falling over very large distances. With this in mind, be sure to keep your objects more or less at their scale in real life (so a car should be about 4 units = 4 metres, for example).
+ปัญหาที่พบบ่อยเกี่ยวกับ ridgibody กับฟิสิกส์ในเกมนั้นคือ "การเคลื่อนไหวที่ช้า" เนื่องจากขนาดของโมเดลที่ใช้
+การตั้งค่าเริ่มต้นของแรงโน้มถ่วงที่กำหนด หนึ่งหน่วย เป็นระยะทาง หนึ่งเมตร กัยเกมที่ไม่ใช้ฟิสิกส์ ขนาดของโมเดล 100 units นั้นมีผลไม่ค่อยแตกต่างมาก
+แต่เมื่อใช้ฟิสิกส์ จะถือว่าเป็นวัตถุที่มีขนาดใหญ่มาก หากขนาดใหญ่ที่ใช้สำหรับวัตถุที่ควรจะมีขนาดเล็กดูเหมือนว่าจะลดลงอย่างช้าๆ - physics engine คิดว่าวัตถุขนาดใหญ่มากจะตกลงไปในระยะทางที่ใหญ่มาก ด้วยเหตุนี้ เพื่อความถูกต้อง วัตถุควรมีขนาดให้เล็กกว่าขนาดจริง (ตัวอย่างเช่น รถควรมีขนาดประมาณ 4 units เท่ากับ 4 เมตร)
 
 - Rigidbody.velocity
 เวกเตอร์ความเร็วของ Rigibody
