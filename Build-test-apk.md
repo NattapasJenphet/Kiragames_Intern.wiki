@@ -3,5 +3,9 @@ car_001 >> https://www.dropbox.com/s/sr0b2m6k5ym35uq/car_alpha001.apk?dl=0
 - เพิ่มอัลกอรึทึมการเลี้ยวด้วย accelerometer
 
 car_002 >> https://www.dropbox.com/s/ibg6q9s7a3l34fg/car_alpha002.apk?dl=0
-- ปรับสูตรการเร่งความเร็ว, การเลี้ยว, การเบรคของรถ
+- ปรับสูตรการเร่งความเร็ว, การเลี้ยว และ การเบรคของรถ
   เปลี่ยนจากการใช้ translate มาใช้ rigibody().AddRelativeForce
+
+car_003 >> https://www.dropbox.com/s/mlkstrrf4yz83l9/car_alpha003.apk?dl=0
+- ปรับสูตรการเคลื่อนที่ , การเบรค โดยใช้การทำงานของ wheelCollider เป็นหลัก
+  เพิ่มฟังก์ชั่นเสียงของตัวเครื่องยนต์และการเบรค
