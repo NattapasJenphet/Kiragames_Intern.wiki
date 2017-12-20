@@ -1,3 +1,8 @@
+car Main menu >> https://www.dropbox.com/s/1b46naqywyuo6i1/car_main_menu.apk?dl=0
+- จัดวาง Layout Main Menu
+- animation ในหน้า main menu 
+- เมื่อกด tap ให้ reload scene 
+
 car_003 >> https://www.dropbox.com/s/covntadf98lcc7g/car_alpha003.apk?dl=0
 - ปรับสูตรการเคลื่อนที่ , การเบรค โดยใช้การทำงานของ wheelCollider เป็นหลัก
 - เพิ่มฟังก์ชั่นการแสดงเกียร์ปัจจุบันของรถ
