@@ -1,9 +1,11 @@
-## Class names ควรเป็น **PascalCase** (อีกชื่อหนึ่งคือ **UpperCamelCase**)
+## Class names 
+ควรเป็น **PascalCase** (อีกชื่อหนึ่งคือ **UpperCamelCase**)
 ตัวอักษรตัวแรกเป็นตัวพิมพ์ใหญ่
 ตัวอย่าง
  - `class ThisIsAnExample`
  - `class HelloWorld`
-## Variable names และ function parameters ควรเป็น **LowerCamelCase**
+## Variable names และ Function parameters 
+ควรเป็น **LowerCamelCase**
 ตัวอักษรแรกจะเป็นตัวเล็ก
 ตัวอย่าง
  - `GameObject testGameObject`
