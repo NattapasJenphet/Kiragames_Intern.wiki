@@ -20,7 +20,7 @@
    `#snake_case
      class hello_world_java`
 ***
-[มาตรฐานการตั้งชื่อของ Microsoft](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines)
+## [มาตรฐานการตั้งชื่อของ Microsoft](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines)
 - มีจุดที่เหมือนกันของ UpperCamelCase และ lowerCamelCase คือ
   - ไม่มีเครื่องหมาย ขีดล่าง (_) ระหว่างคำ
   - ถ้าเป็น Public Member, Type และ Namespace ให้ใช้ UpperCamelCase
