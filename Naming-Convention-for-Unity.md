@@ -1,9 +1,10 @@
-## Class names 
+## Class names และ Method
 ควรเป็น **PascalCase** (อีกชื่อหนึ่งคือ **UpperCamelCase**)
 ตัวอักษรตัวแรกเป็นตัวพิมพ์ใหญ่
 ตัวอย่าง
  - `class ThisIsAnExample`
  - `class HelloWorld`
+ - `void ClickAndEnter`
 ## Variable names และ Function parameters 
 ควรเป็น **LowerCamelCase**
 ตัวอักษรแรกจะเป็นตัวเล็ก
