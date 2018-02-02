@@ -1,7 +1,10 @@
 เกม TicTacToe >>
 https://www.dropbox.com/s/08utzlt2f86i75f/tictactoe_alpha_01.apk?dl=0
-car_004 >>
-
+car_004 >> https://www.dropbox.com/s/ito49l9yw3f0pze/car_alpha004.apk?dl=0
+- เปลี่ยน shader ของโมเดล
+- ปรับสูตรการเคลื่อนที่
+- เพื่มรถสิ่งกีเขวาง
+- เมื่อชนแล้วทำให้เกิด gameover แล้วย้อนกลับไปหน้า menu
 
 car Main menu >> https://www.dropbox.com/s/1b46naqywyuo6i1/car_main_menu.apk?dl=0
 - จัดวาง Layout Main Menu
