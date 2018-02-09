@@ -6,7 +6,7 @@ car_005 >> https://www.dropbox.com/s/7w15j5llfujbdmi/car_alpha005.apk?dl=0
   - การเบรค
   - การเลี้ยว
   - Animation
-- ปิดการทำงานของสคริป SpawnBlock.cs เพื่อทดสอบการ control ของรถได้ง่ายขึ้น
+- ปิดการทำงานของสคริป SpawnBlock.cs (เพื่อทดสอบการ control ของรถได้ง่ายขึ้น)
 
 car_004 >> https://www.dropbox.com/s/ito49l9yw3f0pze/car_alpha004.apk?dl=0
 - เปลี่ยน shader ของโมเดล
