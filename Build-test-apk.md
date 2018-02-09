@@ -4,6 +4,7 @@ car_005 >> https://www.dropbox.com/s/7w15j5llfujbdmi/car_alpha005.apk?dl=0
 - ปรับการ control ของสคริป AccelrometerInput.cs
   - การเร่ง
   - การเบรค
+  - การเลี้ยว
   - Animation
 - ปิดการทำงานของสคริป SpawnBlock.cs
 
