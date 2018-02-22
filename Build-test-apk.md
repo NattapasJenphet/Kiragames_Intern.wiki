@@ -1,3 +1,14 @@
+car_006 >> https://www.dropbox.com/s/1r1425mngwasttq/car_alpha006.apk?dl=0
+- เพิ่มสคริป spawnBlocker เพื่อ genarate ตัวรถสิ่งกีดขวาง
+  - โดยมี action การเลี้ยวซ้าย - ขวา
+- เพิ่มสคริป AutoMove เพื่อควบคถมการทำงานของรถสิ่งกีดขวางตามเงื่อนไขต่างๆ ที่เกิดขึ้น
+  - มี Raycast ที่เช็คเมื่อชนกับ player 
+- ปรับ prefabs รถ
+  - ปรับ box coliider
+  - ปรับ rigibody
+- sound 
+  - เพิ่มเสียงขณะชน
+
 car_005 >> https://www.dropbox.com/s/7w15j5llfujbdmi/car_alpha005.apk?dl=0
 - ปรับการ control ของสคริป AccelrometerInput.cs
   - การเร่ง
